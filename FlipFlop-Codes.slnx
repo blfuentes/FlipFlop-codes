@@ -1,6 +1,8 @@
 <Solution>
   <Folder Name="/Solution Items/">
     <File Path=".gitignore" />
+    <File Path="Directory.Build.props" />
+    <File Path="Directory.Packages.props" />
     <File Path="README.md" />
   </Folder>
   <Project Path="FlipFlopCodes_2025_FS/FlipFlopCodes_2025_FS.fsproj" Id="f8860656-235e-4bb0-b12d-f15c3e206c1e" />
